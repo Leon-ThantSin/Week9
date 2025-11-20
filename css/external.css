@@ -1,0 +1,157 @@
+html { scroll-behavior: smooth; }
+/*    Shared Frame for Banner and Carousel */
+.frame-wide {
+  width: min(1200px, 95vw);   /* width adjust for desktop and smaller screens */
+  margin: 0 auto 24px;        /* center horizontally with a small space at bottom */
+  border-radius: 15px;        /* smooth rounded corners */
+  overflow: hidden;           /* hide anything overflowing the edges */
+  background: none;           /* no background color by default */
+  padding: 0;                 /* no extra padding */
+}
+
+/* Make sure the top banner sits right under the navbar */
+.frame-wide:first-of-type {
+  margin-top: 0;
+}
+
+/* Images inside any frame */
+.frame-wide img {
+  display: block;             /* remove default inline spacing */
+  width: 100%;                /* image stretches to full width */
+  height: auto;               /* keep original aspect ratio */
+  border-radius: inherit;     /* match the parent rounding */
+}
+/* Image Size Fix */
+.carousel-inner img {
+  width: 100%;
+  height: 650px;              /* fixed height for all slides */
+  object-fit: cover;          /* crop images nicely without distortion */
+  border-radius: inherit;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;         /* Shows entire photo, might leave gaps */
+  object-position: center;   /* Warm beige background behind image */
+  border-radius: 15px;
+}
+
+/*   Hero Banner */
+.hero {
+  background: url("../images/Background.jpg") center /cover no-repeat; /* hero background */
+  min-height: 500px;          /* default height */
+  display: flex;              /* use flexbox to center content */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;               /* text color */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6); /* subtle text shadow */
+  border-radius: 15px;
+  width: min(1200px, 95vw);
+  margin: 30px auto;
+  position: relative;
+  overflow: hidden;
+  padding-top: 60px;          /* offset for fixed navbar */
+}
+
+/* Overlay for better text readability */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.3); /* semi-transparent overlay */
+}
+
+.hero .container {
+  position: relative;         /* ensures text appears above overlay */
+  z-index: 2;
+}
+
+/* Hero text shadows for readability */
+.hero h1,
+.hero p {
+  margin-top: 0;              /* remove default spacing */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+/* Global Settings  */
+* {
+  box-sizing: border-box;     /* better box sizing for all elements */
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #F2E2CB;  /* warm, soft background */
+  color: #1F3A37;             /* dark text for readability */
+  line-height: 1.6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+  font-size: 1.1rem;
+}
+
+.navbar .nav-link {
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: #ffe6cc !important; /* light hover effect */
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+/* Navbar background */
+.navbar {
+    background-color: #D9C1A9;  /* add color to navbar */
+}
+/* Footer background */
+footer {
+    background-color: #D9C1A9;  /* add color to footor */
+}
+.btn-myblue {
+    border: 2px solid #292A2B;   /* blue border */
+    color: #688BAD;               /* text color */
+    background-color: #F2E2CB;    /* optional light blue background */
+    border-radius: 8px;
+    padding: 8px 16px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-myblue:hover {
+    background-color: #007bff;
+    color: white;
+}
+====================================================================================
+/* === Page2 cards: make every card the same height === */
+.category-grid .card {           /* stretch all cards to the same height */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-grid .card-img-top {   /* force identical image height */
+  height: 240px;                 /* adjust 220–280px if you prefer */
+  width: 100%;
+  object-fit: cover;             /* fill without distortion */
+}
+
+.category-grid .card-body {      /* keep price aligned to bottom */
+  display: flex;
+  flex-direction: column;
+}
+
+.category-grid .card-body p:last-child {
+  margin-top: auto;              /* pushes the price to the bottom */
+}
+/* make cards align bottom nicely */
+.card.h-100 { display: flex; flex-direction: column; }
+.card-body   { flex: 1 1 auto; }         /* body grows to fill */
+.card-footer { padding-top: 0.5rem; }    /* small spacing */
