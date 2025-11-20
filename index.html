@@ -1,11 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>	
-		<meta charset="UTF-8">
-		<title>Week 9</title>
-	</head>
-	<body>
-		<p>This sentence is using the &euro; symbol </p>
-		<p>This sentence is using the &copy; symbol </p>
-	</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leon Travel Explore Agency</title>
+    <!-- Bootstrap CSS --> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+          rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Link with CSS --> 
+    <link rel="stylesheet" href="css/external.css">
+</head>
+
+<body>
+    <!-- Navbar (sticky) -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="Index.html">Leon Travel Explore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="Index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/Page2.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/Page3.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <div class="frame-wide">
+        <header class="hero d-flex align-items-center">
+            <div class="container text-center text-white">
+                <h1 class="display-4 fw-bold">Welcome to Leon Travel Explore Agency</h1>
+                <p class="lead">🌴 <strong>Escape the Cold:</strong> Discover Warm Winter Getaways Across Asia</p>
+            </div>
+        </header>
+    </div>
+
+    <!-- Main Content Section -->
+    <main class="container-fluid my-5 px-0">
+        <div class="frame-wide">
+            <div class="col-lg-10 mx-auto">
+                <p class="mb-4">
+                    As winter settles in across Ireland and the days grow colder, it's time to chase the sun! <br>
+                    At <strong>Leon Travel Explore Agency</strong>, we've curated a list of 
+                    <em>18 breathtaking destinations</em> where golden beaches, crystal-clear waters, and 
+                    vibrant cultures await. Whether you're dreaming of island retreats, peaceful temples, or 
+                    adventurous city escapes — we've got the perfect getaway for you.
+                </p>
+
+                <p class="mb-4">
+                    Make this winter unforgettable. Pack your bags, leave the chill behind, and 
+                    <strong>start your next adventure with us today!</strong>
+                </p>
+                
+                <p class="text-center mb-5">
+                    Here are our <strong>Top 18 Winter Destinations in Asia</strong> — beautifully grouped by category:<br>
+                    <a href="pages/Page2.html#beaches" class="btn btn-myblue mt-2">🏝️ Islands & Beaches</a>
+                    <a href="pages/Page2.html#culture" class="btn btn-myblue mt-2">🏯 Culture & Heritage</a>
+                    <a href="pages/Page2.html#nature" class="btn btn-myblue mt-2">🌿 Nature & Serenity</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- 🌅 Bootstrap Carousel Section -->
+        <div class="frame-wide">
+            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="2500">
+                <div class="carousel-inner rounded">
+                    
+                    <div class="carousel-item active">
+                        <img src="images/Ngapali.jpg" class="d-block w-100 img-fluid" alt="Ngapali Beach, Myanmar">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Ngapali Beach, Myanmar</h5>
+                            <p>Soft white sands and crystal-clear blue waters — pure paradise.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Bagan.jpg" class="d-block w-100 img-fluid" alt="Bagan, Myanmar">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Bagan, Myanmar</h5>
+                            <p>Discover thousands of ancient temples glowing under the golden Myanmar sun.</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="carousel-item">
+                        <img src="images/Bali Island_2.jpg" class="d-block w-100 img-fluid" alt="Bali Island, Indonesia">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Bali Island, Indonesia</h5>
+                            <p>Experience the island of temples, surf, and golden sunsets in tropical paradise.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="images/Da nang slide.jpeg" class="d-block w-100 img-fluid" alt="Da nang, Vietnam">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Da nang, Vietnam</h5>
+                            <p>Enjoy Vietnam’s vibrant coastal city with warm beaches and scenic mountain views..</p>
+                        </div>
+                    </div>
+
+                    
+                </div> <!-- carousel-inner -->
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div> <!-- /#heroCarousel -->
+        </div> <!-- /.frame-wide -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-white py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">© 2025 Leon Travel Explore Agency</p>
+            <a href="pages/Page3.html#terms" class="text-white me-3 text-decoration-none">Terms & Conditions</a>
+            <a href="pages/Page3.html#privacy" class="text-white text-decoration-none">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+            crossorigin="anonymous">
+    </script>
+</body>
 </html>
